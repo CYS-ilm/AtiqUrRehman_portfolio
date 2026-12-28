@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","buildCommand":"npm run build","framework":"vite","functions":{"api/contact.js":{"maxDuration":30},"api/messages.js":{"maxDuration":15}},"outputDirectory":"dist","rewrites":[{"destination":"/index.html","source":"/((?!api/).*)"}]}

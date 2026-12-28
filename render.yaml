@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: atiq-portfolio
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: BREVO_API_KEY
+        sync: false
+      - key: BREVO_SENDER_EMAIL
+        sync: false
+      - key: BREVO_SENDER_NAME
+        value: Atiq Ur Rehman Portfolio
+      - key: CONTACT_TO_EMAIL
+        value: atiqurrehmancs786@gmail.com
+      - key: ADMIN_TOKEN
+        sync: false
